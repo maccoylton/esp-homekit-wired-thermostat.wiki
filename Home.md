@@ -21,6 +21,9 @@ To install the OTA firmware we need to download bootloader from the latest relea
 
 NOTE flashing the bootloader requires a physical connection, which can be done either by soldering or by making a flashing jig. 
 
+![ESP Connections for flashing](https://github.com/maccoylton/esp-homekit-wired-thermostat/blob/master/ESP%20Connections.jpg)
+
+
 You then need to erase and flash this file to your device as follows, I assume here you have esptool.py installed and know how to put you device into flash mode:- 
 
 `esptool.py -p /dev/cu.usbserial erase_flash `
